@@ -1,0 +1,1 @@
+<i data-lucide="trash" style="stroke:var(--color-error);"></i>

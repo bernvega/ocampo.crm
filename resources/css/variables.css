@@ -1,0 +1,282 @@
+/* ==================================================
+   SISTEMA DE VARIABLES (DESIGN TOKENS)
+   ================================================== */
+
+:root {
+    /* =========================
+       DIMENSIONES GLOBALES
+       ========================= */
+    --altura-topbar: 96px;
+
+    /* =========================
+       COLORES BASE
+       ========================= */
+    --color-primario: #2563eb;
+    --color-primario-oscuro: #1e40af;
+
+    --color-secundario: #1e293b;
+    --color-secundario-oscuro: #0f172a;
+
+    /* =========================
+       FONDOS
+       ========================= */
+    --color-fondo-app: #f3f4f6;
+    --color-fondo-blanco: #ffffff;
+    --color-fondo-suave: #f1f5f9;
+    --color-fondo-fuerte: #dbeafe;
+
+    /* =========================
+       BARRAS
+       ========================= */
+    --color-topbar: #ffffff;
+    --color-sidebar: #1e293b;
+	--sidebar-width: 280px;
+	--sidebar-width-collapsed: 80px;
+
+    /* =========================
+       TEXTO
+       ========================= */
+    --color-texto-principal: #1e293b;
+    --color-texto-secundario: #64748b;
+    --color-texto-invertido: #ffffff;
+    --color-texto-topbar: var(--color-texto-principal);
+
+    /* =========================
+       ICONOS
+       ========================= */
+    --color-icono: #334155;
+
+    /* =========================
+       UI
+       ========================= */
+    --color-borde: #e2e8f0;
+    --color-error-bg: #FEE2E2;
+    --color-error: #DC2626;
+
+    --color-success: #16a34a;
+    --color-warning-bg: #fef3c7;
+    --color-warning: #d97706;
+    --color-hover-sidebar: #334155;
+    --color-success-bg: #dcfce7;
+    --color-muted-bg: #e8ecf0;
+    --color-muted: #7a8494;
+
+
+    
+    /* =========================
+       TIPOGRAFÍA
+       ========================= */
+    --fuente-principal: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    --tamano-texto-base: 14px;
+    --tamano-titulo: 16px;
+    --tamano-texto-mini: 9px;
+    --tamano-texto-pequeno: 12px;
+    --tamano-grande: 20px;
+    --tamano-extra-grande: 24px;
+
+    /* =========================
+       ESPACIADOS
+       ========================= */
+    --espacio-xxs: 3px;
+    --espacio-xs: 6px;
+    --espacio-sm: 10px;
+    --espacio-md: 20px;
+    --espacio-lg: 30px;
+    --espacio-xl: 40px;
+
+    /* =========================
+       BORDES
+       ========================= */
+    --radio-xs: 3px;
+    --radio-sm: 6px;
+    --radio-md: 10px;
+    --radio-lg: 14px;
+
+
+    --spacing: 0.25rem;
+    /* =========================
+       SOMBRAS
+       ========================= */
+    --sombra-suave: 0 2px 5px rgba(0,0,0,0.1);
+	--sombra-media: 0 10px 25px rgba(0,0,0,0.15);
+	--sombra-fuerte: 0 25px 60px rgba(0,0,0,0.35);
+
+    /* =========================
+       TRANSICIONES
+       ========================= */
+    --transicion-rapida: 0.2s ease;
+    --transicion-media: 0.3s ease;
+
+    /* ==================================================
+       VARIABLES SEMÁNTICAS (USADAS POR styles.css)
+       ================================================== */
+
+    /* Fondos por intención */
+    --bg-header: var(--color-topbar);
+    --bg-sidebar: var(--color-sidebar);
+    --bg-card: var(--color-fondo-blanco);
+    --bg-panel: var(--color-fondo-blanco);
+    --bg-modal: var(--color-fondo-blanco);
+
+    /* Texto */
+    --text-main: var(--color-texto-principal);
+    --text-muted: var(--color-texto-secundario);
+    --text-inverse: var(--color-texto-invertido);
+
+    /* Bordes */
+    --border-default: 1px solid var(--color-borde);
+    --radius-card: var(--radio-lg);
+    --radius-panel: var(--radio-md);
+    --radius-modal: var(--radio-lg);
+
+    /* Sombras */
+    --shadow-card: var(--sombra-suave);
+    --shadow-panel: var(--sombra-media);
+    --shadow-modal: var(--sombra-fuerte);
+
+    /* Gradientes */
+    --gradient-primary: linear-gradient(
+        135deg,
+        var(--color-primario),
+        var(--color-primario-oscuro)
+    );
+	--input-bg: var(--color-fondo-blanco);
+    --input-text: var(--color-texto-principal);
+    --input-border: var(--color-borde);
+    --input-focus: var(--color-primario);
+
+    /* Logos */
+    --filtro-logo: none;
+	--logo-glow-from: rgba(255,255,255,0.65);
+	--logo-glow-to: rgba(255,255,255,0.48);
+
+}
+
+dile-menu-overlay {
+   --dile-menu-overlay-z-index:999;
+}
+
+.styled {
+  --dile-menu-overlay-color: #69f;
+  --dile-menu-overlay-border-radius: 0;
+  --dile-menu-overlay-background-color: #303030;
+  --dile-menu-overlay-width: 200px;
+  --dile-menu-overlay-box-shadow: 2px 2px 16px rgb(77, 22, 77);
+  --dile-menu-overlay-transition: ease 1s;
+}
+
+/* ==================================================
+   TEMAS DEL SISTEMA
+   ================================================== */
+
+/* =========================
+   TEMA CLARO
+   ========================= */
+:root[data-tema="claro"] {
+    --color-fondo-app: #f3f4f6;
+    --color-fondo-blanco: #ffffff;
+    --color-fondo-suave: #f1f5f9;
+
+    --color-texto-principal: #0f172a;
+    --color-texto-secundario: #475569;
+    --color-texto-invertido: #ffffff;
+
+    --color-icono: #334155;
+}
+
+/* =========================
+   TEMA AZUL
+   ========================= */
+:root[data-tema="azul"] {
+    --color-topbar: #0b1220;
+    --color-sidebar: #020617;
+
+    --color-primario: #1e40af;
+    --color-primario-oscuro: #1e3a8a;
+
+    --color-fondo-app: #eef2ff;
+    --color-fondo-blanco: #f8fafc;
+
+    --color-texto-principal: #111827;
+    --color-texto-secundario: #475569;
+    --color-texto-invertido: #e5e7eb;
+    --color-texto-topbar: #e5e7eb;
+
+    --color-icono: #334155;
+    --color-borde: #c7d2fe;
+    --color-hover-sidebar: #1e3a8a;
+
+    --filtro-logo: brightness(0) invert(1);
+	--logo-glow-from: rgba(255,255,255,0.85);
+    --logo-glow-to: rgba(255,255,255,0.48);
+}
+
+/* =========================
+   TEMA VERDE
+   ========================= */
+:root[data-tema="verde"] {
+    --color-fondo-app: #f0fdf4;
+    --color-fondo-blanco: #ffffff;
+    --color-fondo-suave: #dcfce7;
+
+    --color-primario: #15803d;
+    --color-primario-oscuro: #166534;
+
+    --color-sidebar: #14532d;
+    --color-topbar: #14532d;
+
+    --color-texto-principal: #064e3b;
+    --color-texto-secundario: #166534;
+    --color-texto-invertido: #ecfdf5;
+    --color-texto-topbar: #ecfdf5;
+
+    --color-icono: #bbf7d0;
+    --color-borde: #bbf7d0;
+}
+
+/* =========================
+   TEMA OSCURO
+   ========================= */
+:root[data-tema="oscuro"] {
+    --color-topbar: #020617;
+    --color-sidebar: #020617;
+
+    --color-primario: #3b82f6;
+    --color-primario-oscuro: #2563eb;
+
+    --color-fondo-app: #020617;
+    --color-fondo-blanco: #0f172a;
+    --color-fondo-suave: #020617;
+
+    --color-texto-principal: #cbd5f5;
+    --color-texto-secundario: #94a3b8;
+    --color-texto-invertido: #e5e7eb;
+    --color-texto-topbar: #f8fafc;
+
+    --color-icono: #94a3b8;
+    --color-borde: #1e293b;
+    --color-hover-sidebar: #1e293b;
+
+    /* Ajustes semánticos */
+    --bg-card: #0f172a;
+    --bg-panel: #0f172a;
+    --bg-modal: #020617;
+
+    --shadow-card: none;
+	
+	--input-bg: #020617;
+    --input-text: #e5e7eb;
+    --input-border: #1e293b;
+
+    --filtro-logo: brightness(0) invert(1);
+	--logo-glow-from: rgba(255,255,255,0.85);
+    --logo-glow-to: rgba(255,255,255,0.48);
+}
+
+/* ==================================================
+   LOGO
+   ================================================== */
+.logo img {
+    filter: var(--filtro-logo);
+}
+

@@ -1,0 +1,1 @@
+<i data-lucide="user-lock" style="stroke:var(--color-error);"></i>

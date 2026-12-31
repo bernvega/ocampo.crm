@@ -1,0 +1,117 @@
+.badge {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--espacio-xs);
+
+    padding: 5px 11px;
+    border-radius: var(--radio-sm);
+
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+
+    border: none;
+
+    transition:
+        background var(--transicion-rapida),
+        box-shadow var(--transicion-rapida);
+}
+
+.badge-primary {
+    background: var(--color-fondo-fuerte);
+    color: var(--color-primario);
+}
+
+.badge-primary .lucide {
+    stroke: var(--color-primario);
+    width: 16px;
+    height: 16px;
+    stroke-width: 1px;
+}
+
+.badge-warning {
+    background: var(--color-warning-bg);
+    color: var(--color-warning);
+}
+
+.badge-warning .lucide {
+    stroke: var(--color-warning);
+    width: 16px;
+    height: 16px;
+    stroke-width: 2px;
+}
+
+
+.badge-primary:hover {
+    filter: brightness(1.05);
+}
+
+.badge-success {
+    background: var(--color-success-bg);
+    color: var(--color-success);
+}
+
+.badge-success .lucide {
+    stroke: var(--color-success);
+    width: 16px;
+    height: 16px;
+    stroke-width: 2px;
+}
+
+.badge-muted {
+    background: var(--color-muted-bg);
+    color: var(--color-muted);
+}
+
+.badge-success .lucide {
+    stroke: var(--color-success);
+    width: 16px;
+    height: 16px;
+    stroke-width: 2px;
+}
+
+.badge-success:hover {
+    filter: brightness(1.05);
+}
+
+.badge-error {
+    background: var(--color-error-bg);
+    color: var(--color-error);
+}
+
+.badge-danger {
+    background: var(--color-error-bg);
+    color: var(--color-error);
+}
+
+
+
+
+.pill {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    aspect-ratio: 1 / 1;
+    width: 25px;
+    height: 25px;
+    padding: 8px;
+    border-radius: 50%;
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.pill-primary {
+    background: var(--color-fondo-fuerte);
+    color: var(--color-primario);
+}
+
+.pill-success {
+    background: var(--color-success-bg);
+    color: var(--color-success);
+}
+
+.pill-muted {
+    background: var(--color-muted-bg);
+    color: var(--color-muted);
+}
+

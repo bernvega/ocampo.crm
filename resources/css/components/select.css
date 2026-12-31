@@ -1,0 +1,12 @@
+input[type="date"] {
+    border-radius: 10px;
+    border: 1px solid var(--input-border);
+    font-size:1.1rem;
+    background: var(--input-bg);
+    color: var(--input-text);
+    transition: all 0.2s ease;
+}
+
+
+
+
